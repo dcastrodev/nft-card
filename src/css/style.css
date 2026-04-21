@@ -1,0 +1,152 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    font-family: "Outfit", sans-serif;
+    background-color: var(--color-main-bg);
+}
+
+img{
+    width: 100%;
+}
+
+.nft-card{
+    width: 352px;
+    height: 597px;
+    box-sizing: border-box;
+    padding: 25px; 
+    border-radius: 13px;
+    background-color: var(--color-card-bg);
+}
+
+.nft-card .image-nft img{
+    border-radius: 8px;
+}
+
+.nft-card .description h1{
+    margin-top: 20px;
+    font-size: 22px;
+    font-weight: 600;
+    color: var(--color-txt-primary);
+    transition: 0.3s ease-in-out;
+}
+
+.description p{
+    margin-top: 18px;
+    line-height: 1.4;
+    font-size: 18px;
+    font-weight: 300;
+    color: var(--color-txt-secondary);
+}
+
+.nft-card .eth-info{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 25px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid var(--color-line);
+}
+
+.eth-info p{
+    display: flex;
+    align-items: center;
+
+}
+
+.eth-info p:first-child{
+    color: var(--color-txt-hover);
+    font-weight: 600;
+}
+.eth-info p:first-child::before{
+    content: '';
+    background: url("../images/icon-ethereum.svg") no-repeat center center;
+    background-size: cover;
+    width: 11px;
+    height: 18px;
+    margin-right: 8px;
+}
+
+.eth-info p:last-child{
+    color: var(--color-txt-secondary);
+    font-weight: 400;
+}
+
+.eth-info p:last-child::before{
+    content: '';
+    background: url("../images/icon-clock.svg") no-repeat center center;
+    background-size: cover;
+    width: 17px;
+    height: 17px;
+    margin-right: 7px;
+}
+
+
+.nft-card .personal-info{
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    color: var(--color-txt-secondary);
+    font-weight: 300;
+    font-size: 16px;
+    letter-spacing: 0.3px;
+    margin-top: 16px;
+}
+
+.personal-info img{
+    width: 30px;
+    height: 30px;
+    border-radius: 100%;
+    border: 1.9px solid var(--color-txt-primary);
+}
+
+.personal-info a{
+    color: var(--color-txt-primary);
+    transition: 0.3s ease-in-out;
+}
+
+
+/* Camadas do Active States */
+
+.description h1:hover, .personal-info a:hover{
+    color: var(--color-txt-hover);
+    cursor: pointer;
+}
+
+.nft-card .image-nft a{
+    position: relative;
+    display: flex;
+    border-radius: 8px;
+}
+
+.nft-card .image-nft a::before{
+    content: '';
+    background-color: var(--color-txt-hover);
+    width: 100%;
+    height: 100%;
+    opacity: 0.4;
+    transition: 0.3s ease-in-out;
+    position: absolute;
+    border-radius: inherit;
+    opacity: 0;
+}
+
+.nft-card .image-nft a::after{
+    content: '';
+    background: url('../images/icon-view.svg') no-repeat center center;
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    transition: 0.3s ease-in-out;
+    opacity: 0;
+}
+
+.nft-card .image-nft a:hover::before{
+    opacity: 0.5;
+}
+
+.image-nft a:hover::after{
+    opacity: 1;
+}
